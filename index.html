@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>事業計画｜全国展開へのロードマップ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Warm Trust -->
+    <!-- Application Structure Plan: A single-page, vertical timeline presentation outlining the multi-year national expansion plan. The structure is chronological, broken into four distinct phases. Each phase details the geographic focus, key objectives, and target metrics (clients, staff). This linear, phased approach is the clearest and most professional way to present a long-term strategic roadmap, making the ambitious goal feel structured and achievable. -->
+    <!-- Visualization & Content Choices: The core visualization is a vertical timeline created with structured HTML and Tailwind CSS. Goal: Organize/Change. Method: HTML/CSS with on-scroll animations. Interaction: Sections animate as the user scrolls. Justification: A timeline is the most intuitive way to visualize a multi-year plan. Each phase is a distinct 'stop' on the journey, clearly explaining the strategic progression. No charts are needed as the focus is on the strategic narrative and key milestones. NO SVG/Mermaid used. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #FDFBF8; /* Warm White */
+            color: #3D3D3D; /* Dark Gray */
+        }
+        .accent-blue { color: #2A4A6A; }
+        .bg-accent-blue { background-color: #2A4A6A; }
+        .border-accent-blue { border-color: #2A4A6A; }
+        .accent-gold { color: #C09553; }
+        .bg-accent-gold { background-color: #C09553; }
+        .border-accent-gold { border-color: #C09553; }
+        .section-title { font-weight: 900; }
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 3rem; 
+            padding-bottom: 3rem;
+        }
+        .timeline-line {
+            position: absolute;
+            left: 1rem;
+            top: 1.5rem;
+            bottom: -1.5rem;
+            width: 4px;
+            background-color: #e2d9c9;
+        }
+        .timeline-item:last-child .timeline-line {
+            display: none;
+        }
+        .timeline-point {
+            position: absolute;
+            left: 1rem;
+            top: 1rem;
+            transform: translateX(-50%);
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <h1 class="text-2xl md:text-3xl font-black accent-blue">全国展開へのロードマップ</h1>
+            <p class="text-sm text-gray-600">— 2万人の人生を支え、日本一になるまでの道筋 —</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16">
+        <div class="max-w-3xl mx-auto">
+            <div class="relative">
+
+                <div class="timeline-item fade-in-section">
+                    <div class="timeline-point bg-accent-gold border-4 border-white shadow-lg"></div>
+                    <div class="timeline-line"></div>
+                    <h2 class="font-black text-3xl accent-blue mb-4">フェーズ１：基盤固め【大阪】</h2>
+                    <p class="font-bold text-gray-500 mb-4">期間：1〜2年後</p>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg mb-2">目標：</h3>
+                        <p class="text-gray-700">大阪で事業モデルを完璧に磨き上げ、再現性のある「勝利の方程式」を確立する。</p>
+                        <ul class="list-disc list-inside text-sm text-gray-600 mt-4 space-y-1">
+                            <li>コーポレートサイトとNPO法人を設立し、信用の土台を固める。</li>
+                            <li>業務マニュアルと研修プログラムを完成させる。</li>
+                            <li>地域での圧倒的な実績を積み上げる。</li>
+                        </ul>
+                        <div class="mt-4 pt-4 border-t border-gray-200 text-center">
+                            <span class="font-bold mr-6">目標顧客数：1,000人</span>
+                            <span class="font-bold">目標スタッフ数：10人</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in-section">
+                    <div class="timeline-point bg-accent-gold border-4 border-white shadow-lg"></div>
+                    <div class="timeline-line"></div>
+                    <h2 class="font-black text-3xl accent-blue mb-4">フェーズ２：巨大市場への挑戦【東京】</h2>
+                    <p class="font-bold text-gray-500 mb-4">期間：3〜4年後</p>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg mb-2">目標：</h3>
+                        <p class="text-gray-700">日本最大の市場である東京で、大阪モデルが通用することを証明し、全国展開への足がかりを築く。</p>
+                        <ul class="list-disc list-inside text-sm text-gray-600 mt-4 space-y-1">
+                            <li>東京支社を開設し、責任者を任命する。</li>
+                            <li>東京エリアに特化したLPとオンライン広告で、集中的に顧客を獲得する。</li>
+                            <li>現地の法律家や医療機関とのネットワークを構築する。</li>
+                        </ul>
+                         <div class="mt-4 pt-4 border-t border-gray-200 text-center">
+                            <span class="font-bold mr-6">目標顧客数：累計 4,000人</span>
+                            <span class="font-bold">目標スタッフ数：40人</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in-section">
+                    <div class="timeline-point bg-accent-gold border-4 border-white shadow-lg"></div>
+                    <div class="timeline-line"></div>
+                    <h2 class="font-black text-3xl accent-blue mb-4">フェーズ３：戦略的全国展開</h2>
+                    <p class="font-bold text-gray-500 mb-4">期間：5〜7年後</p>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg mb-2">目標：</h3>
+                        <p class="text-gray-700">高齢者人口が多い主要都市に拠点を拡大し、事業を指数関数的に成長させる。</p>
+                        <ul class="list-disc list-inside text-sm text-gray-600 mt-4 space-y-1">
+                            <li>高齢者人口の多い順に、**神奈川、愛知、埼玉**へと支社を順次開設。</li>
+                            <li>全拠点を統括する、事業の「司令塔」となる管理プラットフォームを導入する。</li>
+                            <li>NPO法人の子ども支援事業を本格化させる。</li>
+                        </ul>
+                         <div class="mt-4 pt-4 border-t border-gray-200 text-center">
+                            <span class="font-bold mr-6">目標顧客数：累計 12,000人</span>
+                            <span class="font-bold">目標スタッフ数：120人</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in-section">
+                    <div class="timeline-point bg-accent-blue border-4 border-white shadow-lg"></div>
+                    <h2 class="font-black text-3xl accent-blue mb-4">フェーズ４：「日本一」の達成と継承</h2>
+                    <p class="font-bold text-gray-500 mb-4">期間：7〜10年後</p>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg mb-2">目標：</h3>
+                        <p class="text-gray-700">目標の2万人支援を達成し、社会インフラとして、次の世代へ事業を継承する。</p>
+                        <ul class="list-disc list-inside text-sm text-gray-600 mt-4 space-y-1">
+                            <li>**千葉、北海道、兵庫、福岡**など、残る主要都市への展開を完了。</li>
+                            <li>私たちの事業モデルが、国の高齢者支援のスタンダードとなる。</li>
+                            <li>NPOの子ども支援が、社会を動かす巨大なムーブメントとなる。</li>
+                            <li>次世代への事業継承を本格化させる。</li>
+                        </ul>
+                        <div class="mt-4 pt-4 border-t border-gray-200 text-center">
+                            <span class="font-bold mr-6">目標顧客数：20,000人</span>
+                            <span class="font-bold">目標スタッフ数：200人</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    
+    <footer class="text-center py-10 mt-10 border-t">
+        <p class="text-gray-600 font-bold">これが、私たちが共に歩む、未来への道筋です。</p>
+    </footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const sections = document.querySelectorAll('.fade-in-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    });
+</script>
+
+</body>
+</html>
+
